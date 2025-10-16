@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio Rusydi Arrafi - Mahasiswa Informatika yang passionate tentang pengembangan web dan teknologi">
+    <meta name="keywords" content="Rusydi Arrafi, Informatika, Web Development, Portfolio, Mahasiswa">
+    <meta name="author" content="Rusydi Arrafi">
+    <title>Biodata Rusydi Arrafi - Portfolio</title>
+    <link rel="stylesheet" href="Biodata.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👨‍💻</text></svg>">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="loading-content">
+            <div class="loading-spinner">
+                <div class="spinner-ring"></div>
+                <div class="spinner-ring"></div>
+                <div class="spinner-ring"></div>
+            </div>
+            <h2>Loading Portfolio...</h2>
+            <div class="loading-progress">
+                <div class="progress-bar-fill"></div>
+            </div>
+        </div>
+    </div>
+    <!-- Navigation Toolbar -->
+    <nav class="toolbar">
+        <div class="nav-brand">
+            <i class="fas fa-user-circle"></i>
+            <span>Rusydi Arrafi</span>
+        </div>
+        <ul>
+            <li><button id="theme-toggle"><i class="fas fa-moon"></i> Tema</button></li>
+            <li><a href="#hero"><i class="fas fa-home"></i> Beranda</a></li>
+            <li><a href="#about"><i class="fas fa-user"></i> Tentang</a></li>
+            <li><a href="#schedule"><i class="fas fa-calendar"></i> Jadwal</a></li>
+            <li><a href="#skills"><i class="fas fa-code"></i> Keterampilan</a></li>
+            <li><a href="#contact"><i class="fas fa-envelope"></i> Kontak</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>Halo, Saya <span class="highlight">Rusydi Arrafi</span></h1>
+                <p class="hero-subtitle">Mahasiswa Informatika | Pengembang Web | Pembelajar Seumur Hidup</p>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number" data-target="241401023">0</span>
+                        <span class="stat-label">NIM</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" data-target="3">0</span>
+                        <span class="stat-label">Semester</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" data-target="2024">0</span>
+                        <span class="stat-label">Tahun Masuk</span>
+                    </div>
+                </div>
+                <a href="#about" class="cta-button">Pelajari Lebih Lanjut <i class="fas fa-arrow-down"></i></a>
+            </div>
+            <div class="hero-image">
+                <div class="profile-card">
+                    <img src="apalah.jpg" alt="Rusydi Arrafi" class="profile-img">
+                    <div class="profile-overlay">
+                        <h3>Rusydi Arrafi</h3>
+                        <p>Informatika - Kom B</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-mouse">
+                <div class="scroll-wheel"></div>
+            </div>
+            <span>Scroll ke bawah</span>
+        </div>
+    </section>
+    <!-- About Section -->
+    <section id="about" class="section">
+        <h2><i class="fas fa-user"></i> Tentang Saya</h2>
+        <div class="about-grid">
+            <div class="about-card">
+                <div class="card-icon">
+                    <i class="fas fa-birthday-cake"></i>
+                </div>
+                <h3>Informasi Pribadi</h3>
+                <ul class="info-list">
+                    <li><strong>Nama:</strong> Rusydi Arrafi</li>
+                    <li><strong>NIM:</strong> 241401023</li>
+                    <li><strong>Kelas:</strong> B</li>
+                    <li><strong>Tanggal Lahir:</strong> 27 Maret 2006</li>
+                    <li><strong>Asal Sekolah:</strong> SMK MAQUSA</li>
+                    <li><strong>Status:</strong> Anak Kedua dari Dua Bersaudara</li>
+                </ul>
+            </div>
+            <div class="about-card">
+                <div class="card-icon">
+                    <i class="fas fa-heart"></i>
+                </div>
+                <h3>Hobi & Motto</h3>
+                <div class="hobby-section">
+                    <p><strong>Hobi:</strong> <span id="hobby-text">Bermain Bola Basket</span></p>
+                    <div class="hobby-input-group">
+                        <input type="text" id="hobby-input" placeholder="Update hobi Anda">
+                        <button id="update-hobby-btn" class="btn-small">Update</button>
+                    </div>
+                </div>
+                <blockquote class="motto">
+                    <i class="fas fa-quote-left"></i>
+                    Jangan takut gagal, karena keberhasilan datang kepada mereka yang terus berusaha
+                    <i class="fas fa-quote-right"></i>
+                </blockquote>
+            </div>
+            <div class="about-card">
+                <div class="card-icon">
+                    <i class="fas fa-lightbulb"></i>
+                </div>
+                <h3>Perkenalan Singkat</h3>
+                <p>Saya adalah mahasiswa Informatika yang antusias dengan dunia teknologi dan pemrograman. Lahir dan besar di Jakarta, saya memiliki passion dalam pengembangan web dan selalu berusaha untuk belajar hal baru setiap hari.</p>
+                <p>Dengan latar belakang pendidikan dari SMK MAQUSA, saya membawa pengalaman praktis yang berguna dalam dunia akademik dan profesional.</p>
+            </div>
+        </div>
+    </section>
+    <!-- Schedule Section -->
+    <section id="schedule" class="section">
+        <h2><i class="fas fa-calendar-alt"></i> Jadwal Kuliah</h2>
+        <div class="schedule-controls">
+            <button id="toggle-schedule" class="btn-primary">
+                <i class="fas fa-eye"></i> Tampilkan/Sembunyikan Jadwal
+            </button>
+            <div class="schedule-filter">
+                <label for="day-filter">Filter Hari:</label>
+                <select id="day-filter">
+                    <option value="all">Semua Hari</option>
+                    <option value="weekdays">Hari Kerja</option>
+                    <option value="weekend">Akhir Pekan</option>
+                </select>
+            </div>
+        </div>
+        <div class="schedule-container">
+            <table class="schedule-table">
+                <thead>
+                    <tr>
+                        <th><i class="fas fa-calendar-day"></i> Hari</th>
+                        <th><i class="fas fa-book"></i> Mata Kuliah</th>
+                        <th><i class="fas fa-clock"></i> Jam</th>
+                        <th><i class="fas fa-map-marker-alt"></i> Ruangan</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr data-day="senin">
+                        <td><span class="day-badge">Senin</span></td>
+                        <td>Manajemen Investasi</td>
+                        <td>13:00 - 15:30</td>
+                        <td>MNJ3103</td>
+                    </tr>
+                    <tr data-day="selasa">
+                        <td><span class="day-badge">Selasa</span></td>
+                        <td>IELTS Preparation</td>
+                        <td>08:50 - 10:30</td>
+                        <td>SAE3108</td>
+                    </tr>
+                    <tr data-day="rabu">
+                        <td rowspan="2"><span class="day-badge">Rabu</span></td>
+                        <td>Basis Data</td>
+                        <td>10:30 - 13:00</td>
+                        <td>ILK2104</td>
+                    </tr>
+                    <tr data-day="rabu">
+                        <td>Wirausaha Digital</td>
+                        <td>13:50 - 15:30</td>
+                        <td>ILK2108</td>
+                    </tr>
+                    <tr data-day="kamis">
+                        <td rowspan="2"><span class="day-badge">Kamis</span></td>
+                        <td>Struktur Data</td>
+                        <td>08:00 - 10:30</td>
+                        <td>ILK2109</td>
+                    </tr>
+                    <tr data-day="kamis">
+                        <td>Pemrograman Web</td>
+                        <td>12:10 - 14:40</td>
+                        <td>ILK2106</td>
+                    </tr>
+                    <tr data-day="jumat">
+                        <td><span class="day-badge">Jumat</span></td>
+                        <td>Organisasi Arsitektur Komputer</td>
+                        <td>13:50 - 16:20</td>
+                        <td>ILK1108</td>
+                    </tr>
+                    <tr data-day="sabtu" class="weekend">
+                        <td><span class="day-badge weekend">Sabtu</span></td>
+                        <td colspan="3">Tidak Ada Jadwal Kuliah Hari Ini</td>
+                    </tr>
+                    <tr data-day="minggu" class="weekend">
+                        <td><span class="day-badge weekend">Minggu</span></td>
+                        <td colspan="3">Tidak Ada Jadwal Kuliah Hari Ini</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <h2><i class="fas fa-code"></i> Keterampilan & Teknologi</h2>
+        <div class="skills-grid">
+            <div class="skill-category">
+                <h3><i class="fas fa-globe"></i> Web Development</h3>
+                <div class="skill-tags">
+                    <span class="skill-tag html">HTML5</span>
+                    <span class="skill-tag css">CSS3</span>
+                    <span class="skill-tag js">JavaScript</span>
+                    <span class="skill-tag tailwind">Tailwind CSS</span>
+                </div>
+            </div>
+            <div class="skill-category">
+                <h3><i class="fas fa-database"></i> Database</h3>
+                <div class="skill-tags">
+                    <span class="skill-tag mysql">MySQL</span>
+                    <span class="skill-tag mongodb">MongoDB</span>
+                    <span class="skill-tag firebase">Firebase</span>
+                </div>
+            </div>
+            <div class="skill-category">
+                <h3><i class="fas fa-tools"></i> Tools & Others</h3>
+                <div class="skill-tags">
+                    <span class="skill-tag git">Git</span>
+                    <span class="skill-tag vscode">VS Code</span>
+                    <span class="skill-tag figma">Figma</span>
+                    <span class="skill-tag linux">Linux</span>
+                </div>
+            </div>
+        </div>
+        <div class="learning-section">
+            <h3><i class="fas fa-graduation-cap"></i> Sedang Dipelajari</h3>
+            <div class="learning-progress">
+                <div class="progress-item">
+                    <span class="progress-label">React.js</span>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 60%"></div>
+                    </div>
+                    <span class="progress-percent">60%</span>
+                </div>
+                <div class="progress-item">
+                    <span class="progress-label">Node.js</span>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 45%"></div>
+                    </div>
+                    <span class="progress-percent">45%</span>
+                </div>
+                <div class="progress-item">
+                    <span class="progress-label">Python</span>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 70%"></div>
+                    </div>
+                    <span class="progress-percent">70%</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Web Development Knowledge Section -->
+    <section id="web-dev" class="section">
+        <h2><i class="fas fa-laptop-code"></i> Pengetahuan Web Development</h2>
+        <div class="web-dev-grid">
+            <div class="tech-card">
+                <div class="tech-icon">
+                    <i class="fab fa-html5"></i>
+                </div>
+                <h3>HTML5</h3>
+                <p>Struktur dasar halaman web dengan semantic elements, forms, dan multimedia support.</p>
+                <ul>
+                    <li>Semantic HTML</li>
+                    <li>Form validation</li>
+                    <li>Accessibility</li>
+                    <li>SEO optimization</li>
+                </ul>
+            </div>
+            <div class="tech-card">
+                <div class="tech-icon">
+                    <i class="fab fa-css3-alt"></i>
+                </div>
+                <h3>CSS3</h3>
+                <p>Styling dan layout dengan flexbox, grid, animations, dan responsive design.</p>
+                <ul>
+                    <li>Flexbox & Grid</li>
+                    <li>CSS Animations</li>
+                    <li>Media Queries</li>
+                    <li>CSS Variables</li>
+                </ul>
+            </div>
+            <div class="tech-card">
+                <div class="tech-icon">
+                    <i class="fab fa-js-square"></i>
+                </div>
+                <h3>JavaScript</h3>
+                <p>Interaktivitas dengan ES6+, DOM manipulation, dan asynchronous programming.</p>
+                <ul>
+                    <li>ES6+ Features</li>
+                    <li>DOM Manipulation</li>
+                    <li>Async/Await</li>
+                    <li>API Integration</li>
+                </ul>
+            </div>
+            <div class="tech-card">
+                <div class="tech-icon">
+                    <i class="fas fa-wind"></i>
+                </div>
+                <h3>Tailwind CSS</h3>
+                <p>Utility-first framework untuk rapid UI development dengan design system.</p>
+                <ul>
+                    <li>Utility Classes</li>
+                    <li>Responsive Design</li>
+                    <li>Custom Components</li>
+                    <li>Dark Mode Support</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <h2><i class="fas fa-envelope"></i> Hubungi Saya</h2>
+        <div class="contact-grid">
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <h4>Email</h4>
+                        <p>ruyssfi@gmail.com</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <h4>Telepon</h4>
+                        <p>+62 813-8061-4295</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <h4>Lokasi</h4>
+                        <p>Jakarta, Indonesia</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fab fa-github"></i>
+                    <div>
+                        <h4>GitHub</h4>
+                        <a href="https://github.com/rusydiarrafi" target="_blank">@rusydiarrafi</a>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-form">
+                <form id="contact-form">
+                    <div class="form-group">
+                        <label for="name">Nama</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Pesan</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary">
+                        <i class="fas fa-paper-plane"></i> Kirim Pesan
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Rusydi Arrafi</h3>
+                <p>Mahasiswa Informatika yang passionate tentang teknologi dan pengembangan web.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#hero">Beranda</a></li>
+                    <li><a href="#about">Tentang</a></li>
+                    <li><a href="#schedule">Jadwal</a></li>
+                    <li><a href="#skills">Keterampilan</a></li>
+                    <li><a href="#contact">Kontak</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Mata Kuliah</h4>
+                <ul>
+                    <li>Pemrograman Web</li>
+                    <li>Struktur Data</li>
+                    <li>Basis Data</li>
+                    <li>Manajemen Investasi</li>
+                    <li>Wirausaha Digital</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Rusydi Arrafi. Dibuat dengan <i class="fas fa-heart"></i> menggunakan HTML, CSS & JavaScript.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script>
+        // Enhanced JavaScript for better interactivity
+        document.addEventListener('DOMContentLoaded', function() {
+            // Theme toggle
+            const themeToggle = document.getElementById('theme-toggle');
+            const body = document.body;
+            let isDark = false;
+
+            themeToggle.addEventListener('click', () => {
+                isDark = !isDark;
+                body.classList.toggle('dark-mode');
+                const icon = themeToggle.querySelector('i');
+                icon.className = isDark ? 'fas fa-sun' : 'fas fa-moon';
+            });
+
+            // Smooth scrolling for navigation
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                });
+            });
+
+            // Hobby update functionality
+            const hobbyInput = document.getElementById('hobby-input');
+            const updateHobbyBtn = document.getElementById('update-hobby-btn');
+            const hobbyText = document.getElementById('hobby-text');
+
+            updateHobbyBtn.addEventListener('click', () => {
+                const newHobby = hobbyInput.value.trim();
+                if (newHobby) {
+                    hobbyText.textContent = newHobby;
+                    hobbyInput.value = '';
+                    showNotification('Hobi berhasil diperbarui!', 'success');
+                }
+            });
+
+            // Schedule toggle
+            const toggleSchedule = document.getElementById('toggle-schedule');
+            const scheduleContainer = document.querySelector('.schedule-container');
+
+            toggleSchedule.addEventListener('click', () => {
+                scheduleContainer.classList.toggle('hidden');
+                const icon = toggleSchedule.querySelector('i');
+                icon.className = scheduleContainer.classList.contains('hidden') ? 'fas fa-eye-slash' : 'fas fa-eye';
+            });
+
+            // Schedule filter
+            const dayFilter = document.getElementById('day-filter');
+            const scheduleRows = document.querySelectorAll('.schedule-table tbody tr');
+
+            dayFilter.addEventListener('change', () => {
+                const filter = dayFilter.value;
+                scheduleRows.forEach(row => {
+                    const day = row.dataset.day;
+                    if (filter === 'all') {
+                        row.style.display = '';
+                    } else if (filter === 'weekdays') {
+                        row.style.display = (day === 'sabtu' || day === 'minggu') ? 'none' : '';
+                    } else if (filter === 'weekend') {
+                        row.style.display = (day === 'sabtu' || day === 'minggu') ? '' : 'none';
+                    }
+                });
+            });
+
+            // Highlight current day
+            function highlightCurrentDay() {
+                const days = ['minggu', 'senin', 'selasa', 'rabu', 'kamis', 'jumat', 'sabtu'];
+                const today = new Date().getDay();
+                const todayName = days[today];
+
+                scheduleRows.forEach(row => {
+                    if (row.dataset.day === todayName) {
+                        row.classList.add('current-day');
+                    }
+                });
+            }
+
+            highlightCurrentDay();
+
+            // Contact form handling
+            const contactForm = document.getElementById('contact-form');
+
+            contactForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                const formData = new FormData(this);
+                const name = formData.get('name');
+                const email = formData.get('email');
+                const message = formData.get('message');
+
+                if (name && email && message) {
+                    // Simulate form submission
+                    showNotification('Pesan berhasil dikirim! Terima kasih atas kontaknya.', 'success');
+                    this.reset();
+                } else {
+                    showNotification('Mohon lengkapi semua field.', 'error');
+                }
+            });
+
+            // Notification system
+            function showNotification(message, type) {
+                const notification = document.createElement('div');
+                notification.className = `notification ${type}`;
+                notification.innerHTML = `
+                    <i class="fas ${type === 'success' ? 'fa-check-circle' : 'fa-exclamation-circle'}"></i>
+                    <span>${message}</span>
+                    <button class="notification-close">&times;</button>
+                `;
+
+                document.body.appendChild(notification);
+
+                // Show notification
+                setTimeout(() => notification.classList.add('show'), 100);
+
+                // Auto hide after 5 seconds
+                setTimeout(() => {
+                    notification.classList.remove('show');
+                    setTimeout(() => notification.remove(), 300);
+                }, 5000);
+
+                // Close button
+                notification.querySelector('.notification-close').addEventListener('click', () => {
+                    notification.classList.remove('show');
+                    setTimeout(() => notification.remove(), 300);
+                });
+            }
+
+            // Back to top functionality
+            const backToTopBtn = document.getElementById('back-to-top');
+
+            window.addEventListener('scroll', () => {
+                if (window.pageYOffset > 300) {
+                    backToTopBtn.classList.add('show');
+                } else {
+                    backToTopBtn.classList.remove('show');
+                }
+            });
+
+            backToTopBtn.addEventListener('click', () => {
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+
+            // Intersection Observer for animations
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('animate-in');
+                    }
+                });
+            }, observerOptions);
+
+            // Observe all sections
+            document.querySelectorAll('.section').forEach(section => {
+                observer.observe(section);
+            });
+
+            // Typing animation for hero subtitle
+            function typeWriter(element, text, speed = 50) {
+                let i = 0;
+                element.innerHTML = '';
+                function type() {
+                    if (i < text.length) {
+                        element.innerHTML += text.charAt(i);
+                        i++;
+                        setTimeout(type, speed);
+                    }
+                }
+                type();
+            }
+
+            // Apply typing animation to hero subtitle
+            const heroSubtitle = document.querySelector('.hero-subtitle');
+            if (heroSubtitle) {
+                const originalText = heroSubtitle.textContent;
+                typeWriter(heroSubtitle, originalText, 80);
+            }
+
+            // Particle background effect
+            function createParticles() {
+                const particlesContainer = document.createElement('div');
+                particlesContainer.className = 'particles';
+                document.body.appendChild(particlesContainer);
+
+                for (let i = 0; i < 50; i++) {
+                    const particle = document.createElement('div');
+                    particle.className = 'particle';
+                    particle.style.left = Math.random() * 100 + '%';
+                    particle.style.animationDelay = Math.random() * 20 + 's';
+                    particle.style.animationDuration = (Math.random() * 10 + 10) + 's';
+                    particlesContainer.appendChild(particle);
+                }
+            }
+
+            createParticles();
+
+            // Enhanced hover effects
+            document.querySelectorAll('.skill-tag').forEach(tag => {
+                tag.addEventListener('mouseenter', function() {
+                    this.style.transform = 'scale(1.1) rotate(2deg)';
+                });
+                tag.addEventListener('mouseleave', function() {
+                    this.style.transform = 'scale(1) rotate(0deg)';
+                });
+            });
+
+            // Progress bar animation
+            function animateProgressBars() {
+                const progressBars = document.querySelectorAll('.progress-fill');
+                progressBars.forEach(bar => {
+                    const width = bar.style.width;
+                    bar.style.width = '0%';
+                    setTimeout(() => {
+                        bar.style.width = width;
+                    }, 500);
+                });
+            }
+
+            // Trigger progress animation when skills section is visible
+            const skillsSection = document.getElementById('skills');
+            if (skillsSection) {
+                const skillsObserver = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            animateProgressBars();
+                            skillsObserver.unobserve(entry.target);
+                        }
+                    });
+                }, { threshold: 0.5 });
+
+                skillsObserver.observe(skillsSection);
+            }
+
+            // Counter animation for hero stats
+            function animateCounter(element, target, duration = 2000) {
+                const start = 0;
+                const increment = target / (duration / 16); // 60 FPS
+                let current = start;
+
+                const timer = setInterval(() => {
+                    current += increment;
+                    if (current >= target) {
+                        element.textContent = target;
+                        clearInterval(timer);
+                    } else {
+                        element.textContent = Math.floor(current);
+                    }
+                }, 16);
+            }
+
+            // Trigger counter animation when hero section is visible
+            const heroSection = document.getElementById('hero');
+            if (heroSection) {
+                const heroObserver = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            const statNumbers = document.querySelectorAll('.stat-number[data-target]');
+                            statNumbers.forEach(number => {
+                                const target = parseInt(number.getAttribute('data-target'));
+                                animateCounter(number, target);
+                            });
+                            heroObserver.unobserve(entry.target);
+                        }
+                    });
+                }, { threshold: 0.5 });
+
+                heroObserver.observe(heroSection);
+            }
+        });
+    </script>
+</body>
+</html>
